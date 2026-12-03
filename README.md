@@ -20,3 +20,17 @@ Simulation and statistical analysis of **100 GeV primary cosmic ray air showers*
 - `analysis/`: Python plotting and statistical scripts
 - `data/`: `*_100GeV.csv` and `*_20ev.csv` (`event_id,x1,z1,x2,z2,pdg,energy_MeV`)
 - `figures/en/` & `figures/tr/`: Annotated English and Turkish figures
+
+---
+
+## 5. Visual Results (English & Turkish)
+
+### English Figures (`figures/en/`)
+![100 GeV Air Showers (EN)](figures/en/air_showers_100GeV.png)
+![Air Shower Analysis (EN)](figures/en/air_showers_analysis.png)
+![20-Event Statistics (EN)](figures/en/air_showers_statistics_20ev.png)
+
+### Turkish Figures (`figures/tr/`)
+![100 GeV Hava Sağanakları (TR)](figures/tr/air_showers_100GeV.png)
+![Hava Sağanağı Analizi (TR)](figures/tr/air_showers_analysis.png)
+![20 Olay İstatistikleri (TR)](figures/tr/air_showers_statistics_20ev.png)
