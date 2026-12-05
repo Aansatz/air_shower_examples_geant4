@@ -48,3 +48,11 @@ Simulation and statistical analysis of **100 GeV primary cosmic ray air showers*
 ![100 GeV Hava Sağanakları (TR)](figures/tr/air_showers_100GeV.png)
 ![Hava Sağanağı Analizi (TR)](figures/tr/air_showers_analysis.png)
 ![20 Olay İstatistikleri (TR)](figures/tr/air_showers_statistics_20ev.png)
+
+## License & Citation
+
+This repository is licensed under the **MIT License**.
+
+If you use this code or simulation setup in your research, please cite:
+
+> **Mehmet Cem ATEŞ** (2026). *air_shower_examples_geant4*. GitHub repository: `https://github.com/Aansatz/air_shower_examples_geant4` (ORCID: [0009-0008-0413-4838](https://orcid.org/0009-0008-0413-4838))
